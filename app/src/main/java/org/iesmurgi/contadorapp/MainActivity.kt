@@ -21,8 +21,6 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             ContadorAppTheme {
-                // Para configurar alineación vertical en un Scaffold
-
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     ContadorApp(
                         modifier = Modifier
@@ -35,15 +33,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
+@Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun MainActivityPreview() {
     ContadorAppTheme {
