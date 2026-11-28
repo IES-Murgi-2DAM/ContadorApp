@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">ContadorApp</string>
+    <string name="increment_support_text">Introduce un número entero positivo</string>
 </resources>

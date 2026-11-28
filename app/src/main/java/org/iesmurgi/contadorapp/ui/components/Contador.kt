@@ -12,8 +12,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
+import org.iesmurgi.contadorapp.R
 import org.iesmurgi.contadorapp.ui.icons.add
 import org.iesmurgi.contadorapp.ui.icons.refresh
 
@@ -36,7 +38,9 @@ fun Contador(
     ) {
         Text(text = "Contador $id: $contador", fontSize = MaterialTheme.typography.bodyLarge.fontSize)
         OutlinedTextField(
-            modifier = Modifier.fillMaxWidth(0.6f).align(Alignment.CenterHorizontally),
+            modifier = Modifier
+                .fillMaxWidth(0.6f)
+                .align(Alignment.CenterHorizontally),
             value = incremento,
             onValueChange = onIncrementoChange,
             label = { Text("Incremento $id") },
@@ -45,7 +49,7 @@ fun Contador(
             isError = hasError,
             supportingText = {
                 if (hasError) {
-                    Text("Introduce un número entero positivo")
+                    Text(stringResource(R.string.increment_support_text))
                 }
             }
         )
